@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>REXO FINDS | Premium Glass Edition</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Animated Background Shapes -->
+  <div class="circle"></div>
+  <div class="circle"></div>
+
+  <div class="container">
+    <header>
+      <div class="logo">REXO<span>FINDS</span></div>
+      <button class="cart-btn" onclick="toggleCart()">
+        <span class="icon">🛒</span>
+        <span id="cart-count">0</span>
+      </button>
+    </header>
+
+    <section class="hero">
+      <h2>Modern Tech. <span>Transparent Prices.</span></h2>
+      <p>Experience the future of shopping with our curated premium collection.</p>
+    </section>
+
+    <main class="products" id="product-list"></main>
+  </div>
+
+  <!-- Glass Cart Drawer -->
+  <div class="cart-overlay" id="overlay" onclick="toggleCart()"></div>
+  <div class="cart" id="cart">
+    <h2>Your Collection</h2>
+    <div id="cart-items"></div>
+    <div class="cart-footer">
+      <div class="total-row">
+        <span>Total Amount</span>
+        <span>₹<span id="total">0</span></span>
+      </div>
+      <button class="checkout-btn">Proceed to Checkout</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
